@@ -1,0 +1,15 @@
+Fiber ratios f_12/f_11: min=61396851/13643749 (a_-=0.8999997142), max=61396890/13643749 (a_+=0.9000002858)
+Piecewise-constant certificate (N=10000): rho_0 = 1.8375835995 (96465604883079/52495900000000)
+Unsplit Gauss-sum exponent:     theta = 0.9306170070 < 46531/50000 = 0.930620
+Unrestricted split-block (j=2s): theta = 0.9132341474 < 22831/25000 = 0.913240
+Coupled affine transfer (eta <= 8489/5000):
+  counting exponent theta = 0.9103123434 < 2710/2977 = 0.9103124 < 0.91032
+  long-suffix phase depth c = 1.3700300435 > 137/100 = 1.37
+  at j <= 1.369 log_5 X: T_j(I) >> X^0.91035 >> X^0.91032 >> Z(I)
+Dyadic Postnikov linearization & exact factorization of M_r^* verified for r=2,3,4
+1-step affine recurrence & exact beta <-> -beta symmetry verified for r=2,3
+C^2 linear-convexity enclosure verified across all intervals at N=32,128
+Lower-conductor d>0 decomposition (s=3, d=1, r=2) verified
+  Small-group check j=2, l=2: max|S|=1.9754 <= sharp=9.0000 <= crude=9.0000
+  Small-group check j=4, l=3: max|S|=39.0443 <= sharp=414.9732 <= crude=414.9732
+  Small-group check j=4, l=4: max|S|=16.9856 <= sharp=82.9946 <= crude=82.9946

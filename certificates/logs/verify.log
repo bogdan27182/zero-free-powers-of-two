@@ -1,0 +1,8 @@
+All six rational logarithm comparisons passed.
+Center 1 width-39 word 662255934294080361723899841308593750016 first zero indices (2, 2, 2, 3)
+Center -1 width-39 word 068993187243336251412983983755111694336 first zero indices (38, 9, 9, 9)
+Center 41831634154208781861608307 width-39 word 085139949065446218860806653851474067456 first zero indices (5, 10, 10, 12)
+Center -41831634154208781861608307 width-39 word 637579197076942550460281121923395485696 first zero indices (18, 6, 22, 22)
+Small powers, all 192 progressions, ending examples and multi-step witnesses passed.
+Scan intervals, checksums and all ten maximizing exponents passed.
+The six-digit dimension certificate passed at every carry.

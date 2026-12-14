@@ -1,0 +1,49 @@
+86 conjecture — exhaustive verification through exponent 10^13 by two independent programs, 2026-12-05
+
+Inclusive exponent interval [0, 10000000000000]. All 10000000000001 exponents were tested.
+Exponents with zero-free powers (36, including exponent zero):
+0 1 2 3 4 5 6 7 8 9 13 14 15 16 18 19 24 25 27 28 31 32 33 34 35 36 37 39 49 51 67 72 76 77 81 86
+
+The first 1536 powers were expanded exactly. On the remaining exponents
+both scans independently identified 15422492 powers with 128 nonzero
+trailing digits. For each of these a longer exact decimal suffix supplies
+a zero. The maximum distance of a first zero is 309 digits from the
+right, first attained at exponent 7879942137257. The units position is index 0.
+All rows agreed in both programs on the solution list, number of candidates,
+sum modulo 2^64, bitwise XOR, maximum first-zero index, and its first exponent.
+Aggregate sum modulo 2^64 = 3313113147706248294. Aggregate XOR = 5153472018394.
+
+scan86.cpp uses packed decimal nibbles (two digits per byte), double-dabble
+updates, exact 10^128 checkpoints, and an independent 384-digit GMP fallback.
+check_scan86.cpp instead uses ordinary base-100 bytes, a lookup table,
+CRT checkpoints reconstructed modulo 5^128 and 2^128, and a 480-digit
+fallback with repeated division by ten. Every high candidate had an actual
+zero within the initial fallback precision in this scan. Segment boundaries
+are different in the two runs. Program status was OK for every row.
+
+lo hi inclusive_count passed128 sum_mod_2^64 xor max_index first_exponent packed_chunks base100_segments
+0 1000000000000 1000000000001 1543088 771832042175091308 932457916158 268 292471797694 238419 125000
+1000000000001 2000000000000 1000000000000 1543585 2315596162039099642 1032620562762 267 1644648299695 238419 125000
+2000000000001 3000000000000 1000000000000 1541392 3853566184083874267 4148485458689 275 2721291084584 238419 125000
+3000000000001 4000000000000 1000000000000 1544899 5407488879357882214 2602733524080 250 3669239341399 238419 125000
+4000000000001 5000000000000 1000000000000 1541528 6936754399730630621 8388739583431 261 4935377965676 238419 125000
+5000000000001 6000000000000 1000000000000 1540328 8472181354318025125 1769989077749 270 5459058382853 238419 125000
+6000000000001 7000000000000 1000000000000 1541749 10021304788905115926 6489245631248 258 6702024336385 238419 125000
+7000000000001 8000000000000 1000000000000 1541488 11560831575228288833 107373498757 308 7879942137257 238419 125000
+8000000000001 9000000000000 1000000000000 1541058 13099067267538312556 16884351891650 251 8469420543857 238419 125000
+9000000000001 10000000000000 1000000000000 1543377 14661466789168134266 10473707719290 262 9904713696821 238419 125000
+
+To reproduce on an x86-64 CPU with AVX-512 VBMI/VBMI2, GMP and OpenMP, build
+from this directory. The programs accept inclusive endpoints. Per-row runs give
+the printed checksums. A single whole-range run gives the aggregate values.
+
+g++ -O3 -march=native -std=c++17 -fopenmp scan86.cpp -lgmpxx -lgmp -o scan86
+g++ -O3 -march=native -std=c++17 -fopenmp check_scan86.cpp -lgmpxx -lgmp -o check_scan86
+OMP_NUM_THREADS=16 ./scan86 0 10000000000000
+OMP_NUM_THREADS=16 ./check_scan86 0 10000000000000
+
+Positive control for both scans: through 2500000000 inclusive the maximum
+first-zero index was 217 at 781717865, as also reported by MathWorld.
+The OEIS A007377 comment by David Radcliffe, 2022-08-21, reports 10^10.
+https://oeis.org/A007377
+https://mathworld.wolfram.com/Zero.html

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Compiled certificate and scan programs
+certificates/affine_fourier
+certificates/check_prefix
+certificates/sparse86
+certificates/scan86
+certificates/check_scan86
+*.o
+a.out
+
+# Lean / Lake build output
+lean/.lake/
+lean/lake-packages/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store

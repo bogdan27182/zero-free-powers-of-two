@@ -1,0 +1,24 @@
+width=336 parameter_base=5 weight=5
+h=0 partial_exponents=4 largest_first_zero=12 unresolved=0
+h=1 partial_exponents=72 largest_first_zero=56 unresolved=0
+h=2 partial_exponents=2280 largest_first_zero=84 unresolved=0
+h=3 partial_exponents=80400 largest_first_zero=141 unresolved=0
+h=4 partial_exponents=2875304 largest_first_zero=198 unresolved=0
+h=5 partial_exponents=103474456 largest_first_zero=261 unresolved=0
+direct solutions below 1344: 0 1 2 3 4 5 6 7 8 9 13 14 15 16 18 19 24 25 27 28 31 32 33 34 35 36 37 39 49 51 67 72 76 77 81 86
+width=336 parameter_base=25 runs=2
+h=0 partial_exponents=4 largest_first_zero=12 unresolved=0
+h=1 partial_exponents=1218 largest_first_zero=80 unresolved=0
+h=2 partial_exponents=639389 largest_first_zero=183 unresolved=0
+direct solutions below 1344: 0 1 2 3 4 5 6 7 8 9 13 14 15 16 18 19 24 25 27 28 31 32 33 34 35 36 37 39 49 51 67 72 76 77 81 86
+width=336 parameter_base=125 runs=2
+h=0 partial_exponents=4 largest_first_zero=12 unresolved=0
+h=1 partial_exponents=3666 largest_first_zero=110 unresolved=0
+h=2 partial_exponents=4537738 largest_first_zero=243 unresolved=0
+direct solutions below 1344: 0 1 2 3 4 5 6 7 8 9 13 14 15 16 18 19 24 25 27 28 31 32 33 34 35 36 37 39 49 51 67 72 76 77 81 86
+width=336 parameter_base=5 runs=3
+h=0 partial_exponents=4 largest_first_zero=12 unresolved=0
+h=1 partial_exponents=718 largest_first_zero=76 unresolved=0
+h=2 partial_exponents=249092 largest_first_zero=168 unresolved=0
+h=3 partial_exponents=87533062 largest_first_zero=291 unresolved=0
+direct solutions below 1344: 0 1 2 3 4 5 6 7 8 9 13 14 15 16 18 19 24 25 27 28 31 32 33 34 35 36 37 39 49 51 67 72 76 77 81 86

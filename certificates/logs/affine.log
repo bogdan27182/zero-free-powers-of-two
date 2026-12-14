@@ -1,0 +1,12 @@
+Target eta <= 16978/10000 = 1.6978000
+Certified div-5 suboperator (L_{5|} 1) <= 100003666/100000000 = 1.0000367 <= 1.05
+Level p=3 (mod 625): certified 240/250 balls; subdividing 10 balls to p=4 (50 children)
+Level p=4 (mod 3125): certified 45/50 children; subdividing 5 balls to p=5 (25 children)
+Level p=5 (mod 15625): certified 25/25 children; subdividing 0 balls to p=6 (0 children)
+Level p=6 (mod 78125): certified 0/0 children; remaining failures: 0
+Partition coverage weight: 31250/31250
+SUCCESS! Full exact-integer certificate over ALL of Z_5^* in 88.1346854s:
+  Certified eta <= 16978/10000 (max verified row ratio = 1.6977613)
+  Max witness condition number C = max(W)/min(W) = 4.6016321
+  Implied counting exponent theta = 0.9103123
+  Implied long-suffix asymptotic depth c = 1.3700300 * log_5(X)

@@ -1,0 +1,26 @@
+name = "zero_free_powers"
+version = "0.1.0"
+defaultTargets = ["ZeroFreePowers"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "ZeroFreePowers"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "AffineCompute"
+precompileModules = true
+
+[[lean_lib]]
+name = "SparseCompute"
+precompileModules = true
+
+[[lean_lib]]
+name = "HCompute"
+precompileModules = true

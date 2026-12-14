@@ -1,0 +1,8 @@
+Sharp-width witnesses verified for depths 1 through 1000, including the 33-digit nonzero example.
+Verified the 12 aligned triples, all four example powers, and every single deletion at 4, 8, 12 and 24 groups.
+Horizontal in the middle third through 128: 16 misses, last 128.
+Across three rows in the middle third through 128: 21 misses, last 128.
+Minimum covering widths for 1 through 15 surplus bits: 1 1 2 3 3 4 5 5 5 6 7 7 8 8 9
+Checked 133 true-power overlaps, the 86/87 cutoff, and 64 sharp collision thresholds.
+All 162 two-digit block-and-carry pairs in one ancestor. The 810 prescribed digits pass. First zero at 813.
+Verified prescribed blocks on four different backward rows in one trajectory.
